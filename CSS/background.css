@@ -1,0 +1,12 @@
+.bigDiv {
+    width: 100%;
+    height: 650px;
+    background-image: url("https://media-www.sqspcdn.com/images/pages/homepage-2025/grow-your-business/scheduling-desktop-1500w.webp");
+background-repeat: no-repeat;   
+background-size: cover;
+background-position: right 30% 80%;
+
+background-color: rgb(59, 44, 32);
+background-blend-mode: overlay;
+color: white;
+}

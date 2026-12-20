@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrabble Board</title>
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 1px solid black;
+            background-color: green;
+            width: 75px;
+            height: 75px;
+            text-align: center;
+        }
+
+        #top td {
+            background-color: white;
+            border: none;
+            height: 40px;
+        }
+
+        #bottom td {
+            background-color: white;
+            border: none;
+            height: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr id="top">
+            <td></td>
+            <td>A</td>
+            <td>B</td>
+            <td>C</td>
+            <td>D</td>
+            <td>E</td>
+            <td>F</td>
+            <td>G</td>
+            <td>H</td>
+            <td>I</td>
+            <td>J</td>
+            <td>K</td>
+            <td>L</td>
+            <td>M</td>
+            <td>N</td>
+            <td>O</td>
+            <td></td>
+        </tr>
+
+        <!-- row 1 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">1</td>
+            <td style="background-color: red;">TRIPLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: red;">TRIPLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: red;">TRIPLE<br>WORD<br>SCORE</td>
+            <td style="background-color: white; border: none; width: 40px;">1</td>
+        </tr>
+
+        <!-- row 2 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">2</td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">2</td>
+        </tr>
+
+        <!-- row 3 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">3</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">3</td>
+        </tr>
+
+        <!-- row 4 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">4</td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td style="background-color: white; border: none; width: 40px;">4</td>
+        </tr>
+
+        <!-- row 5 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">5</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">5</td>
+        </tr>
+
+        <!-- row 6 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">6</td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">6</td>
+        </tr>
+
+        <!-- row 7 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">7</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">7</td>
+        </tr>
+
+        <!-- row 8 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">8</td>
+            <td style="background-color: red;">TRIPLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">&#9733;</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: red;">TRIPLE<br>WORD<br>SCORE</td>
+            <td style="background-color: white; border: none; width: 40px;">8</td>
+        </tr>
+
+        <!-- row 9 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">9</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">9</td>
+        </tr>
+
+        <!-- row 10 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">10</td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">10</td>
+        </tr>
+
+        <!-- row 11 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">11</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">11</td>
+        </tr>
+
+        <!-- row 12 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">12</td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td style="background-color: white; border: none; width: 40px;">12</td>
+        </tr>
+
+        <!-- row 13 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">13</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">13</td>
+        </tr>
+
+        <!-- row 14 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">14</td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: dodgerblue;">TRIPLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightyellow;">DOUBLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td style="background-color: white; border: none; width: 40px;">14</td>
+        </tr>
+
+        <!-- row 15 -->
+        <tr>
+            <td style="background-color: white; border: none; width: 40px;">15</td>
+            <td style="background-color: red;">TRIPLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: red;">TRIPLE<br>WORD<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: lightskyblue;">DOUBLE<br>LETTER<br>SCORE</td>
+            <td></td>
+            <td></td>
+            <td style="background-color: red;">TRIPLE<br>WORD<br>SCORE</td>
+            <td style="background-color: white; border: none; width: 40px;">15</td>
+        </tr>
+
+        <tr id="bottom">
+            <td></td>
+            <td>A</td>
+            <td>B</td>
+            <td>C</td>
+            <td>D</td>
+            <td>E</td>
+            <td>F</td>
+            <td>G</td>
+            <td>H</td>
+            <td>I</td>
+            <td>J</td>
+            <td>K</td>
+            <td>L</td>
+            <td>M</td>
+            <td>N</td>
+            <td>O</td>
+            <td></td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

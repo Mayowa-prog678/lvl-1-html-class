@@ -1,0 +1,527 @@
+/* =========================================================
+   CADBURY HOMEPAGE CLONE – STYLES
+   Colours taken from the original site's CSS
+   ========================================================= */
+
+:root {
+  --purple: #4B0983;
+  --dark-purple: #3B0073;
+  --light-purple: #D2C1E0;
+  --gold: #EBC373;
+  --charcoal: #1E1E1E;
+  --gold-gradient: linear-gradient(90deg, #f1cd76 2%, #ffecb2 42%, #d0a651 71%, #ffecb2);
+  --gold-gradient-hover: linear-gradient(270deg, #fbecb3, #c4a557 33.85%, #e7cb7a 67.19%, #fbecb3);
+  --font: "Gibson", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.04em;
+  color: var(--charcoal);
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+.container {
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ---------- Headings (Cadbury style: uppercase, spaced) ---------- */
+h1, h2, h3, h4 {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+h1 { font-size: 56px; line-height: 1.05; }
+h2 { font-size: 44px; line-height: 1.1; margin-bottom: 16px; }
+h3 { font-size: 34px; line-height: 32px; }
+h4 { font-size: 24px; line-height: 24px; letter-spacing: 0.12em; }
+
+/* ---------- Helper colour classes ---------- */
+.purple-text { color: var(--purple); }
+.white-text  { color: #fff; }
+
+/* Gold gradient text – the signature Cadbury look */
+.gold-text {
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Thin gold line above gradient headings */
+.gold-border {
+  border-top: 2px solid;
+  border-image: var(--gold-gradient) 1;
+  padding-top: 4px;
+}
+
+/* Small gold bar under a heading */
+.gold-line {
+  display: block;
+  width: 48px;
+  height: 8px;
+  background: var(--gold-gradient);
+  margin: 24px 0 32px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  min-width: 240px;
+  padding: 12px 16px;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2.16px;
+  text-transform: uppercase;
+  text-align: center;
+  transition: all 0.5s linear;
+}
+.btn-gold {
+  background: var(--gold-gradient);
+  color: var(--dark-purple);
+}
+.btn-gold:hover { background: var(--gold-gradient-hover); }
+
+.btn-purple {
+  background: var(--purple);
+  color: #fff;
+}
+.btn-purple:hover { background: #9D80B9; }
+
+.btn-wide { min-width: 320px; }
+
+/* Grey box used where the original photo loads via JavaScript */
+.placeholder {
+  width: 100%;
+  min-height: 420px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px dashed rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-align: center;
+  padding: 20px;
+}
+
+/* =========================================================
+   1. NOTIFICATION BAR
+   ========================================================= */
+.notice {
+  position: relative;
+  background: #E9CB73;
+  color: #000;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  padding: 8px 70px;
+}
+.notice a { text-decoration: underline; }
+.notice-close {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================================================
+   2. HEADER
+   ========================================================= */
+.header {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: linear-gradient(180deg, rgba(32, 20, 55, 0.5), rgba(32, 20, 55, 0));
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 120px;
+}
+.logo img { height: 64px; width: auto; }
+
+.nav ul {
+  display: flex;
+  align-items: center;
+}
+.nav a {
+  display: inline-block;
+  margin: 0 15px;
+  padding: 15px 0;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+}
+.nav a:hover {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.arrow { font-size: 12px; margin-left: 6px; }
+
+.nav .shop-btn {
+  background: var(--gold-gradient);
+  color: var(--dark-purple);
+  border: none;
+  border-radius: 100px;
+  padding: 8px 16px;
+  min-width: 120px;
+  text-align: center;
+  letter-spacing: 2.16px;
+}
+.nav .shop-btn:hover { color: var(--dark-purple); background: var(--gold-gradient-hover); }
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #fff;
+  padding-left: 15px;
+}
+.search-icon { color: #fff; font-size: 18px; }
+.search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+  height: 44px;
+  width: 140px;
+}
+.search input::placeholder { color: var(--light-purple); }
+
+/* =========================================================
+   3. HERO
+   ========================================================= */
+.hero {
+  background: var(--purple);
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  padding-top: 120px;
+  color: #fff;
+}
+.hero-text {
+  width: 46%;
+  margin-left: 80px;
+}
+.hero-text h1 { margin-bottom: 16px; }
+.hero-text p { max-width: 447px; margin-bottom: 32px; }
+
+/* =========================================================
+   4–8, 11. SPLIT SECTIONS (image + text side by side)
+   ========================================================= */
+.split {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.split-reverse { flex-direction: row-reverse; }
+
+.split-img,
+.split-text { width: 50%; }
+
+.split-img .placeholder { min-height: 600px; border: none; }
+
+.split-text { padding: 50px 8%; }
+.split-text p { margin-bottom: 32px; }
+
+/* Placeholder on white background needs a darker look */
+.split[style*="#fff"] .placeholder,
+.centered-section .placeholder,
+.visit .placeholder {
+  background: var(--light-purple);
+  border: 2px dashed var(--purple);
+  color: var(--purple);
+}
+
+.tag {
+  display: inline-block;
+  font-size: 24px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  border-top: 2px solid;
+  border-bottom: 2px solid;
+  padding-top: 4px;
+  margin-bottom: 16px;
+}
+.tag-gold {
+  border-image: var(--gold-gradient) 1;
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* =========================================================
+   5. NEW PRODUCT (centred)
+   ========================================================= */
+.centered-section {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 80px 16px;
+}
+.centered-section p { margin-bottom: 24px; }
+.product-shot { margin-top: 40px; min-height: 320px; }
+
+/* =========================================================
+   9. RECIPES
+   ========================================================= */
+.recipes {
+  position: relative;
+  text-align: center;
+  padding: 80px 0 48px;
+}
+.recipe-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 40px auto;
+}
+.recipe-card {
+  position: relative;
+  height: 560px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,.3), 0 8px 16px 4px rgba(0,0,0,.15);
+  transition: transform 0.5s;
+}
+.recipe-card:hover { transform: translateY(-6px); }
+.recipe-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 24px 48px;
+  background: linear-gradient(0deg, rgba(0,0,0,.6) 38.61%, transparent 62.36%);
+}
+.recipe-overlay h3 { margin-bottom: 25px; }
+.recipe-meta {
+  display: flex;
+  gap: 40px;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* Floating chocolate chunks */
+.cameo { position: absolute; z-index: 2; }
+.cameo-left-1 { left: 60px; top: 20px; width: 120px; }
+.cameo-left-2 { left: 135px; top: 120px; width: 80px; }
+
+/* =========================================================
+   10. NEWSLETTER
+   ========================================================= */
+.newsletter {
+  position: relative;
+  overflow: hidden;
+  background: var(--light-purple);
+  text-align: center;
+  padding: 80px 16px;
+}
+.newsletter p {
+  max-width: 600px;
+  margin: 0 auto 35px;
+}
+.cameo-news-left  { left: 8%; top: 11%; width: 25%; max-width: 300px; }
+.cameo-news-right { right: 6.5%; bottom: 27%; width: 7.4%; }
+
+/* =========================================================
+   12. SOCIAL STORIES
+   ========================================================= */
+.stories {
+  text-align: center;
+  padding: 80px 16px 40px;
+  background: #faf6f0;
+}
+.stories h2 { font-size: 52px; }
+.stories p { max-width: 400px; margin: 0 auto 40px; }
+.social-big {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.social-big img { width: 80px; }
+
+/* =========================================================
+   13. WHY NOT VISIT
+   ========================================================= */
+.visit {
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 64px 16px 40px;
+  text-align: center;
+}
+.visit h2 { margin-bottom: 40px; }
+.visit-grid {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+.visit-card {
+  width: 25%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,.3), 0 8px 16px 4px rgba(0,0,0,.15);
+  transition: transform 0.5s;
+}
+.visit-card:hover { transform: translateY(-6px); }
+.visit-card h4 {
+  background: var(--purple);
+  color: #fff;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 32px;
+}
+.visit-card .placeholder { min-height: 220px; border: none; }
+
+/* =========================================================
+   14. FOOTER
+   ========================================================= */
+.footer {
+  background: var(--purple);
+  color: #fff;
+  padding: 41px 0 32px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-logo { max-width: 400px; }
+.footer-social { display: flex; gap: 38px; }
+.footer-social img { width: 32px; transition: transform 0.5s; }
+.footer-social img:hover { transform: scale(1.17); }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 2px solid #A584C1;
+  margin-top: 42px;
+  padding-top: 32px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.footer-links { display: flex; flex-wrap: wrap; }
+.footer-links li { margin-left: 24px; }
+.copyright { white-space: nowrap; margin-right: 24px; }
+.footer-links a { text-transform: uppercase; }
+.footer-links a:hover { text-decoration: underline; }
+
+/* =========================================================
+   MOBILE (below 768px)
+   ========================================================= */
+@media (max-width: 768px) {
+  h1 { font-size: 40px; line-height: 42px; }
+  h2 { font-size: 40px; line-height: 40px; }
+  h3 { font-size: 28px; line-height: 28px; }
+
+  .notice { padding: 8px 50px; }
+
+  .header-inner { min-height: 80px; }
+  .logo img { height: 48px; }
+  .nav, .search { display: none; }
+
+  .hero { min-height: 680px; text-align: center; }
+  .hero-text { width: 100%; margin: 0; }
+  .hero-text p { margin: 0 auto 32px; }
+
+  .split,
+  .split-reverse { flex-direction: column; }
+  .split-img, .split-text { width: 100%; }
+  .split-img .placeholder { min-height: 320px; }
+  .split-text { text-align: center; padding: 50px 24px; }
+  .gold-line { margin: 24px auto 32px; }
+
+  .recipe-grid { grid-template-columns: 1fr; }
+  .recipe-card { height: 440px; }
+  .cameo-left-1, .cameo-left-2 { display: none; }
+
+  .visit-grid { flex-wrap: wrap; }
+  .visit-card { width: 48%; }
+  .visit-card h4 { min-height: 88px; font-size: 18px; padding: 0 16px; }
+
+  .footer-top { flex-direction: column; gap: 60px; }
+  .footer-logo { max-width: 278px; }
+  .footer-bottom { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
+  .footer-links li { width: 50%; margin: 0 0 20px; }
+}
+
+/* =========================================================
+   PHOTOS (added later – replaces the dashed placeholder boxes)
+   ========================================================= */
+
+/* Hero: purple tint over a chocolate photo */
+.hero {
+  background:
+    linear-gradient(90deg, rgba(75, 9, 131, 0.95) 35%, rgba(75, 9, 131, 0.3)),
+    url("https://images.unsplash.com/photo-1511381939415-e44015466834?w=1600&q=80") center / cover;
+}
+
+/* Split-section photos fill their half and get soft rounded corners */
+.split-img {
+  padding: 40px;
+}
+.split-img img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;          /* crops the photo instead of stretching it */
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* New product photo */
+.product-shot {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+/* Recipe cards use the photo as a background */
+.recipe-card {
+  background-color: #5e3a24;   /* shows while the photo loads */
+  background-size: cover;
+  background-position: center;
+}
+
+/* Visit cards */
+.visit-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .split-img { padding: 24px; }
+  .split-img img { height: 300px; }
+}

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Java</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        td {
+            vertical-align: top;
+        }
+
+        #nav a {
+            color: white;
+            padding: 10px;
+        }
+
+        #subnav a {
+            color: black;
+            padding: 10px;
+        }
+
+        #cards {
+            border-collapse: separate;
+            border-spacing: 16px;
+            margin: auto;
+        }
+
+        #footer {
+            background-color: rgb(255, 255, 255);
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <table id="nav" style="background-color: skyblue; width: 100%; height: 90px;">
+        <tr>
+            <td style="vertical-align: middle; padding-left: 20px;">
+                <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVdl5g8TtlCpgGJac0uQtnCZDZoyTYbIFgAXN5HzdEwA&s=10" height="50" width="50" alt=""></a>
+                <a href="#" style="color: orange;">Learn</a>
+                <a href="#">Download</a>
+                <a href="#">Community</a>
+                <a href="#">Contribute</a>
+                <a href="#">News</a>
+                <a href="#">Future</a>
+                <a href="#">Playground</a>
+            </td>
+        </tr>
+    </table>
+
+    
+    <table id="subnav" style="background-color: rgb(255, 255, 255); width: 100%; height: 45px;">
+        <tr>
+            <td style="vertical-align: middle; padding-left: 20px;">
+                <a href="#" style="color: firebrick;">Tutorials</a>
+                <a href="#">Watch &amp; Listen</a>
+                <a href="#">FAQ</a>
+                <a href="#">Oracle University</a>
+            </td>
+        </tr>
+    </table>
+
+    
+    <table id="cards">
+        <tr>
+            <td colspan="4"><h1>General Tutorials</h1></td>
+        </tr>
+
+            
+            <tr>
+                <!-- card 1 -->
+                <td style="border: 1px solid lightgray; width: 300px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td><img src="https://dev.java/assets/thumbnail/learn/01_Running-your-first-application.jpg" alt="Your First Steps in Java" width="300" height="170"></td>
+                        </tr>
+                        <tr>
+                            <td id="title1" style="background-color: aliceblue; height: 70px;"><h3>Your First Steps in Java</h3></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p><a href="#">Your first Java code</a></p>
+                                <p><a href="#">Using IDEs</a></p>
+                                <p><a href="#">Launching Simple Source-Code Programs</a></p>
+                                <p><a href="#">JShell - The Java Shell Tool</a></p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <!-- card 2 -->
+                <td style="border: 1px solid lightgray; width: 300px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td><img src="https://dev.java/assets/thumbnail/learn/03_Getting-to-know-the-language.jpg" alt="Getting to Know the Language" width="300" height="170"></td>
+                        </tr>
+                        <tr>
+                            <td id="title2" style="background-color: aliceblue; height: 70px;"><h3>Getting to Know the Language</h3></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p><a href="#">Language Basics</a></p>
+                                <p><a href="#">Object Oriented-Programming</a></p>
+                                <p><a href="#">Generics, Lambda, and Pattern Matching</a></p>
+                                <p><a href="#">Annotations and Exceptions</a></p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <!-- card 3 -->
+                <td style="border: 1px solid lightgray; width: 300px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td><img src="https://dev.java/assets/thumbnail/learn/04_Mastering-the-API.jpg" alt="Mastering the API" width="300" height="170"></td>
+                        </tr>
+                        <tr>
+                            <td id="title3" style="background-color: aliceblue; height: 70px;"><h3>Mastering the API</h3></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p><a href="#">Collections and Streams</a></p>
+                                <p><a href="#">Managing Out-of-Memory Data</a></p>
+                                <p><a href="#">Managing Dates and Regular Expressions</a></p>
+                                <p><a href="#">Reflection and Method Handles</a></p>
+                                <p><a href="#">Virtual Threads</a></p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <!-- card 4 -->
+                <td style="border: 1px solid lightgray; width: 300px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td><img src="https://dev.java/assets/thumbnail/learn/05_Organizing-your-application.jpg" alt="Organizing your Application" width="300" height="170"></td>
+                        </tr>
+                        <tr>
+                            <td id="title4" style="background-color: aliceblue; height: 70px;"><h3>Organizing your Application</h3></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p><a href="#">Modules</a></p>
+                                <p><a href="#">Creating Runtime and Application Images with JLink</a></p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+        
+
+            <tr>
+                <!-- card 5 -->
+                <td style="border: 1px solid lightgray; width: 300px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td><img src="https://dev.java/assets/thumbnail/learn/06_Getting-to-know-the-JVM.jpg" alt="Getting to know the JVM" width="300" height="170"></td>
+                        </tr>
+                        <tr>
+                            <td id="title5" style="background-color: aliceblue; height: 70px;"><h3>Getting to know the JVM</h3></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p><a href="#">The Core JDK Tools</a></p>
+                                <p><a href="#">JFR, Monitoring and Troubleshooting</a></p>
+                                <p><a href="#">Security Tools and Garbage Collection</a></p>
+                                <p><a href="#">Other Tools</a></p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+
+                <!-- card 6 -->
+                <td style="border: 1px solid lightgray; width: 300px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td><img src="https://dev.java/assets/thumbnail/learn/07_Rich-client-applications.jpg" alt="Fundamentals of Security using JDK Libraries" width="300" height="170"></td>
+                        </tr>
+                        <tr>
+                            <td id="title6" style="background-color: aliceblue; height: 70px;"><h3>Fundamentals of Security using JDK Libraries</h3></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p><a href="#">Introduction to Java Encryption/Decryption</a></p>
+                                <p><a href="#">Fundamentals of Digital Signatures and Certificates in Java</a></p>
+                                <p><a href="#">Monitoring Java Application Security with JDK tools and JFR Events</a></p>
+                                <p><a href="#">Leveraging JDK Tools and Updates to Help Safeguard Java Applications</a></p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+
+
+                <!-- card 7 -->
+                <td style="border: 1px solid lightgray; width: 300px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td><img src="https://dev.java/assets/thumbnail/learn/09_Security.jpg" alt="Developing Rich Client Applications with JavaFX" width="300" height="170"></td>
+                        </tr>
+                        <tr>
+                            <td id="title7" style="background-color: aliceblue; height: 70px;"><h3>Developing Rich Client Applications with JavaFX</h3></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p><a href="#">Download and Setup JavaFX</a></p>
+                                <p><a href="#">JavaFX Fundamentals</a></p>
+                                <p><a href="#">Introduction to JavaFX animations</a></p>
+                                <p><a href="#">Accessibility in JavaFX</a></p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+
+                <!-- card 8 -->
+                <td style="border: 1px solid lightgray; width: 300px;">
+                    <table style="width: 100%;">
+                        <tr>
+                            <td><img src="https://dev.java/assets/thumbnail/learn/08_More-resources.jpg" alt="Validate Foundational Knowledge" width="300" height="170"></td>
+                        </tr>
+                        <tr>
+                            <td id="title8" style="background-color: aliceblue; height: 70px;"><h3>Validate Foundational Knowledge</h3></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p><a href="#">Getting Started with Java Certification</a></p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+        
+        <tr>
+            <td colspan="4"><hr><h1>References for the latest release</h1></td>
+        </tr>
+        <tr>
+            <td><a href="#">Java Documentation</a></td>
+            <td><a href="#">Java API Docs</a></td>
+            <td><a href="#">Java Release Notes</a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><a href="#">Java Language and Virtual Machine Specifications</a></td>
+            <td><a href="#">Secure Coding Guidelines</a></td>
+            <td><a href="#">Java Administrators</a></td>
+            <td></td>
+        </tr>
+    </table>
+
+    
+    <table id="footer">
+        <tr>
+            <td style="width: 20%;"></td>
+                <td>
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">About Java</a></li>
+                        <li><a href="#">About OpenJDK</a></li>
+                        <li><a href="#">Getting Started</a></li>
+                        <li><a href="#">Oracle Java</a></li>
+                            <li><a href="#">Subscription</a></li>
+                    </ul>
+                </td>
+                <td>
+                    <h4>Downloads</h4>
+                    <ul>
+                        <li><a href="#">All Releases</a></li>
+                        <li><a href="#">Source Code</a></li>
+                    </ul>
+                </td>
+                <td>
+                    <h4>Learning Java</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Java 27 API Docs</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </td>
+                <td>
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#">Java User Groups</a></li>
+                        <li><a href="#">Java Conferences</a></li>
+                        <li><a href="#">Contributing</a></li>
+                        <li><a href="#">Java Bugs</a></li>
+                    </ul>
+                </td>
+                <td>
+                    <h4>Stay Informed</h4>
+                    <ul>
+                        <li><a href="#">Inside.java</a></li>
+                        <li><a href="#">Newscast</a></li>
+                        <li><a href="#">Podcast</a></li>
+                        <li><a href="#">Java on YouTube</a></li>
+                        <li><a href="#">@java on X</a></li>
+                    </ul>
+                </td>
+            <td style="width: 20%;"></td>
+        </tr>
+        <tr>
+            <td colspan="7" style="text-align: center; padding: 20px;">
+                <p><a href="#"><img src="data:image/jpeg;base64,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" alt=""></a> | <a href="#"><img src="data:image/png;base64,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" alt=""></a> 
+                    <a href="#"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAeFBMVEX/////AAD/vLz/zs7/wsL/+/v/5OT/0dH/ycn/8/P/ra3/7u7/6en/4OD/xsb/OTn/mpr/Pz//ICD/Xl7/o6P/CQn/KSn/sbH/a2v/VFT/Rkb/n5//29v/WVn/jIz/YmL/FBT/d3f/MTH/hob/fn7/Tk7/cXH/kpKHFLEKAAADXElEQVR4nO2b63aiMBCA5Q4CIhcBEblqff83XKi7W9vNIAmB5Jyd72fPafoVwswkmex2CIIgCIIgCIIgCIIg/xeG4bqe6fulZWm2fdB1XSUw/Phg25pllb5veq5rGPw1fE3dH6s2r+Pr+VwUYdB1adQ0J2WSU9NEadcFYVGcr3Fd52113OuW7y4x9DQ16etg+i+zEdR9oloerZFziYNmDZ8vmiC+OBRK5m1dny9u5lynJNrKSVGiZJaS8bGd0sjHnIl/3dZJUa7vnTZ+TiPtO6dkeydFeTOvzDcRcR1O09/gZrHgO/2UkyfGSVGmovtFlNTUrLqLkrpPvL1UlFTqglIHId/eyMkGpYQEqSd7UKoSJ/WAnIxYnFQOpWWnEycVQPWeK85JUaDPzxQpBaU/W6SUBkhlIqVUQOohUuoISLXUI2X0vwJxA6TO1CNZO41XSR8DUgX1SMPsNDI+WbzgKTXE3AePPA5IGSGb1FDy1MulQnKecemzzN/gYtM/5R8AecZcILVz9gvX+h25TPfpZ+xrGPaWhbmUnGdK+v/1e24ol0yttCRKafQbUj8Tlkr/rfwhsohSDBX6P1nUuLDWZA05I+v0IxEGYt1wOx2IUioXqeGDoU9XI+QygaFyIT9yI2MJDytLDVpH+vCSrS01vMOcj9Sep9QQtSiLmk2khqlFNRZ5jcxbauCIUnOkHAlfn0UZQ7cICdT78atLGQ/6mE6W4pX7uKYZXlIlW0LWiVKcSpeWSQkqXWweRR5DJn4CFHkcyuGM/cgZKIelXDhIucSScjG6ZNl+WGvZzr7BYXLYpAI2OJi3grgcVHDdn2LLKfOl6F+CtbPX3l5sqUfK+DUMQBuxUm5ZC93cJ5dTkh6DSHlgJOXRmpSHkCKPa2uwi0rGg22RLQBwX4m4ZokGbpaQsq1EygYcOVuVpGzqEtX+Vk05iWoUfNPbLCRUwX1Kv2m3d4KKzhc2b9OFqvNXjHZbp3ZeJ7+Erd8DZr+VUz+7SX7ASeJg5ecVBXFCc53gE89SkyoPV7jp0IR5tWe4ePGC4fiWniVVn9fjHZV7EQZBl453VN786SaK0i4IwuL+vKLSV0mmW6bD+xLNqPh5m6ecus3zdZen9E3Pc1fQQBAEQRAEQRAEQRAEkZxf8ahMXLQNRiAAAAAASUVORK5CYII=" alt=""></a></p> 
+             
+                        <p><a href="#">Copyright</a> &copy; 2026 Oracle and/or its affiliates. All rights reserved.</p>
+                <p><a href="#">Terms of Use</a> | <a href="#">Privacy</a> | <a href="#">Trademarks</a></p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

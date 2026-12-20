@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mayowa Amosun</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Mayowa Amosun (Mayor): Nigerian writer, youth advocate and founder of MayorInspires.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;700&display=swap">
+<style>
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+img { max-width: 100%; }
+
+/* Layout: a loud sunflower hero band with oversized type, then books as bright CSS-drawn covers, talks as stacked bars, and a coral contact band. */
+:root {
+  --bg: #fffdf8;
+  --fg: #1b1530;
+  --muted: #5a5470;
+  --line: #e6e1f0;
+  --sun: #ffcf33;
+  --coral: #ff5a45;
+  --teal: #0fa596;
+  --ink: #2a1f66;
+  --plum: #b8327a;
+  --on-color: #1b1530;
+  --display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15121f; --fg: #f6f2ff; --muted: #b3abc9; --line: #2e2842;
+    --sun: #ffcf33; --coral: #ff6b57; --teal: #19b8a8; --ink: #5b4bd6; --plum: #d24a93;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15121f; --fg: #f6f2ff; --muted: #b3abc9; --line: #2e2842;
+  --sun: #ffcf33; --coral: #ff6b57; --teal: #19b8a8; --ink: #5b4bd6; --plum: #d24a93;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); line-height: 1.02; margin: 0; text-wrap: balance; }
+.eyebrow { font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
+
+/* Nav + hero */
+.hero { background: var(--sun); color: var(--on-color); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); position: relative; overflow: hidden; }
+nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 22px; flex-wrap: wrap; }
+.logo { font-family: var(--display); font-weight: 800; font-size: 22px; text-decoration: none; }
+.logo span { color: var(--coral); }
+nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-weight: 600; }
+nav ul a { text-decoration: none; border-bottom: 2px solid transparent; }
+nav ul a:hover { border-color: currentColor; }
+.hero-body { padding-block: 40px 72px; display: grid; gap: 28px; position: relative; z-index: 1; }
+.hero h1 { font-size: clamp(54px, 11vw, 148px); font-weight: 800; letter-spacing: -.035em; }
+.hero h1 em { font-style: normal; color: var(--coral); -webkit-text-stroke: 0; }
+.hero h1 .outline { color: transparent; -webkit-text-stroke: 2px var(--on-color); }
+.hero p.lede { font-size: clamp(19px, 2.2vw, 24px); max-width: 34ch; margin: 0; font-weight: 500; }
+.cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid var(--on-color); transition: transform .15s ease; }
+.btn:hover { transform: translateY(-2px); }
+.btn.solid { background: var(--on-color); color: var(--sun); }
+.blob { position: absolute; border-radius: 50%; z-index: 0; }
+.blob.a { width: 340px; height: 340px; background: var(--coral); right: -80px; top: 90px; }
+.blob.b { width: 180px; height: 180px; background: var(--teal); right: 220px; bottom: -60px; }
+.quote-mark { position: absolute; right: 30px; top: 120px; font-family: var(--display); font-weight: 800; font-size: 300px; line-height: 1; color: var(--sun); z-index: 0; pointer-events: none; }
+@media (max-width: 720px) { .blob.a { width: 200px; height: 200px; right: -90px; top: 70px; } .blob.b { display: none; } .quote-mark { font-size: 170px; right: 6px; top: 70px; } }
+
+/* Ticker */
+.ticker { background: var(--fg); color: var(--bg); overflow: hidden; white-space: nowrap; padding-block: 12px; font-family: var(--display); font-weight: 800; font-size: 20px; }
+.ticker-track { display: inline-block; animation: slide 30s linear infinite; }
+.ticker-track span { margin-right: 36px; }
+.ticker-track span:nth-child(3n+1)::after { content: "✶"; color: var(--sun); margin-left: 36px; }
+@keyframes slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } .btn, .book { transition: none; } }
+
+section { padding-block: 88px; }
+.sec-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; }
+.sec-head h2 { font-size: clamp(40px, 6vw, 72px); font-weight: 800; letter-spacing: -.03em; }
+.sec-head p { max-width: 42ch; color: var(--muted); margin: 0; }
+
+/* About */
+.about { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: start; }
+.about > * { min-width: 0; }
+.about .big { font-family: var(--display); font-weight: 500; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.2; margin: 0; letter-spacing: -.01em; }
+.about .big mark { background: linear-gradient(transparent 58%, var(--sun) 58%); color: inherit; padding: 0 .1em; }
+.about-copy p { margin: 0 0 1em; max-width: 60ch; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px; }
+.fact { border-top: 3px solid var(--fg); padding-top: 10px; }
+.fact b { display: block; font-family: var(--display); font-size: 36px; line-height: 1; }
+.fact small { color: var(--muted); font-size: 14px; }
+@media (max-width: 820px) { .about { grid-template-columns: 1fr; gap: 28px; } }
+
+/* Books */
+.books { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 28px; }
+.book { text-decoration: none; display: grid; gap: 14px; transition: transform .2s ease; }
+.book:hover { transform: translateY(-6px) rotate(-1deg); }
+.cover { aspect-ratio: 2 / 3; max-width: 100%; border-radius: 4px 12px 12px 4px; padding: 22px 18px; display: flex; flex-direction: column; justify-content: space-between; color: var(--on-color); position: relative; overflow: hidden; box-shadow: inset 10px 0 0 rgba(0,0,0,.12), 0 14px 30px -14px rgba(27,21,48,.55); }
+.cover .t { font-family: var(--display); font-weight: 800; font-size: 28px; line-height: .98; letter-spacing: -.02em; position: relative; z-index: 1; }
+.cover .a { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; position: relative; z-index: 1; }
+.cover::after { content: ""; position: absolute; border-radius: 50%; width: 160px; height: 160px; right: -50px; bottom: -40px; background: rgba(255,255,255,.28); }
+.c-coral { background: var(--coral); }
+.c-teal { background: var(--teal); }
+.c-sun { background: var(--sun); }
+.c-ink { background: var(--ink); color: #fff; }
+.c-plum { background: var(--plum); color: #fff; }
+.book h3 { font-size: 20px; }
+.book p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; border: 1.5px solid var(--fg); margin-bottom: 6px; }
+.tag.free { background: var(--teal); border-color: var(--teal); color: var(--on-color); }
+
+/* Talks */
+.talks-band { background: var(--ink); color: #fff; }
+.talks-band .sec-head p { color: #d8d2f5; }
+.topics { display: grid; gap: 0; border-top: 2px solid rgba(255,255,255,.25); }
+.topic { display: grid; grid-template-columns: 1fr 1.2fr auto; gap: 24px; align-items: center; padding-block: 26px; border-bottom: 2px solid rgba(255,255,255,.25); }
+.topic > * { min-width: 0; }
+.topic h3 { font-size: clamp(26px, 3.4vw, 40px); font-weight: 800; letter-spacing: -.02em; }
+.topic p { margin: 0; color: #d8d2f5; }
+.topic .for { font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--sun); white-space: nowrap; }
+@media (max-width: 760px) { .topic { grid-template-columns: 1fr; gap: 8px; } }
+
+/* Contact */
+.contact { background: var(--coral); color: var(--on-color); }
+.contact h2 { font-size: clamp(48px, 9vw, 120px); font-weight: 800; letter-spacing: -.04em; margin-bottom: 28px; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: var(--bg); color: var(--fg); border-radius: 18px; padding: 22px; display: grid; gap: 8px; align-content: start; }
+.card .eyebrow { color: var(--muted); }
+.card .val { font-family: var(--display); font-weight: 800; font-size: 21px; word-break: break-word; user-select: all; }
+.card button { justify-self: start; font: inherit; font-weight: 700; font-size: 14px; padding: 8px 16px; border-radius: 999px; border: 2px solid var(--fg); background: transparent; color: var(--fg); cursor: pointer; }
+.card a.val { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--coral); text-underline-offset: 4px; }
+footer { padding-block: 28px; color: var(--muted); font-size: 14px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* v2 additions */
+.card.wide { grid-column: span 2; min-width: 0; }
+@media (max-width: 600px) { .card.wide { grid-column: auto; } }
+.hero-body { grid-template-columns: 1.25fr .9fr; align-items: center; }
+.hero-text { display: grid; gap: 26px; min-width: 0; }
+.portrait { position: relative; justify-self: center; width: min(100%, 380px); }
+.portrait img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 200px 200px 24px 24px; border: 4px solid var(--on-color); box-shadow: 14px 14px 0 var(--on-color); }
+.portrait .badge { position: absolute; left: -18px; bottom: 28px; background: var(--teal); color: var(--on-color); border: 3px solid var(--on-color); font-weight: 800; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; padding: 10px 14px; border-radius: 14px; transform: rotate(-4deg); max-width: 220px; line-height: 1.3; }
+.hero h1 { font-size: clamp(52px, 8.6vw, 124px); }
+@media (max-width: 860px) { .hero-body { grid-template-columns: 1fr; } .portrait { width: min(82%, 340px); } .portrait .badge { left: -8px; } }
+.motto { font-family: var(--display); font-weight: 800; font-size: clamp(22px, 2.6vw, 30px); margin: 0; }
+.motto span { color: var(--coral); }
+.roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+.role { border: 2.5px solid var(--fg); border-radius: 20px; padding: 24px; display: grid; gap: 10px; align-content: start; }
+.role .eyebrow { color: var(--muted); }
+.role h3 { font-size: 26px; font-weight: 800; letter-spacing: -.01em; }
+.role p { margin: 0; color: var(--muted); font-size: 16px; }
+.role.hl { background: var(--sun); color: var(--on-color); border-color: var(--sun); }
+.role.hl p, .role.hl .eyebrow { color: var(--on-color); }
+.socials { display: flex; flex-wrap: wrap; gap: 10px; }
+.socials a { text-decoration: none; font-weight: 700; padding: 10px 16px; border-radius: 999px; border: 2px solid var(--fg); background: var(--bg); color: var(--fg); }
+.socials a:hover { background: var(--fg); color: var(--bg); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="blob a" aria-hidden="true"></div>
+  <div class="blob b" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">Mayor<span>Inspires</span></a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero-body" id="top">
+      <div class="hero-text">
+        <span class="eyebrow">Writer · Youth advocate · Entrepreneur</span>
+        <h1>Mayowa<br><em>Amosun</em></h1>
+        <p class="lede">Nigerian writer and founder of MayorInspires, helping young people find their voices and act on their ideas now, not someday.</p>
+        <p class="motto">Speak Growth. <span>Live Purpose.</span></p>
+        <div class="cta-row">
+          <a class="btn solid" href="#writing">Read my work ↓</a>
+          <a class="btn" href="#contact">Work with me</a>
+        </div>
+      </div>
+      <figure class="portrait" style="margin:0">
+        <img src="mayowa.jpg" alt="Mayowa Amosun in a blue suit, smiling, hand resting at his chin" width="640" height="800">
+        <figcaption class="badge">2026 Youth Ambassador · World Literacy Foundation</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Speak Growth</span><span>Live Purpose</span><span>MayorInspires</span><span>Start Where You Are</span><span>A Fair Pace is a Fair Place</span><span>Youth Power for Global Literacy</span>
+    <span>Speak Growth</span><span>Live Purpose</span><span>MayorInspires</span><span>Start Where You Are</span><span>A Fair Pace is a Fair Place</span><span>Youth Power for Global Literacy</span>
+  </div>
+</div>
+
+<main>
+  <section id="about">
+    <div class="wrap about">
+      <p class="big">Young people shouldn't have to wait until they're older to <mark>make a real difference</mark>.</p>
+      <div class="about-copy">
+        <p>Mayowa Amosun, popularly known as Mayor, is a Nigerian writer, youth advocate, entrepreneur and social impact enthusiast who uses ideas, words and innovation to create meaningful change.</p>
+        <p>As a writer, he explores identity, personal growth, society, human experience and the realities of growing up. Beyond the page, he's interested in entrepreneurship and technology, and in how both can open up more opportunities for young people.</p>
+        <p>He's driven by a simple conviction: ideas deserve to become action, growth should be intentional, and every young person deserves a chance to make a difference.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What I build</h2>
+        <p>Writing, advocacy and ventures, all pointed at the same goal: helping young people grow on purpose.</p>
+      </div>
+      <div class="roles">
+        <div class="role hl">
+          <span class="eyebrow">Founder</span>
+          <h3>MayorInspires</h3>
+          <p>A youth-focused platform for personal development, purposeful living, writing and youth empowerment. It offers content, learning resources and opportunities for young people to find their voices and build their abilities.</p>
+        </div>
+        <div class="role">
+          <span class="eyebrow">Advocacy · 2026</span>
+          <h3>World Literacy Foundation</h3>
+          <p>Selected as a 2026 Youth Ambassador through the Youth Power for Global Literacy programme, championing literacy and youth development internationally.</p>
+        </div>
+        <div class="role">
+          <span class="eyebrow">Ventures</span>
+          <h3>ENZI LTD</h3>
+          <p>Associated with ENZI LTD, a company developing innovative products and ventures that solve everyday problems with technology and business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="writing" class="talks-band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Writing</h2>
+        <p>Books and essays on growing up, growing on purpose, and the society young people inherit. More essays on <a href="https://medium.com/@mayowaamosun" target="_blank" rel="noopener" style="color:var(--sun)">Medium ↗</a>.</p>
+      </div>
+      <div class="topics">
+        <div class="topic"><h3>Start Where You Are</h3><p>A Growth Guide for Teens. Practical encouragement to begin with what you already have instead of waiting for perfect conditions.</p><span class="for">Book</span></div>
+        <div class="topic"><h3>A Fair Pace is a Fair Place</h3><p>On growth, pace and finding your place without racing anyone else's timeline.</p><span class="for">Book</span></div>
+        <div class="topic"><h3>Racism in My Land</h3><p>An article on social injustice close to home, published on Tribune Online.</p><span class="for">Tribune Online</span></div>
+        <div class="topic"><h3><a href="https://mayowaamosun.medium.com/absurdity-is-the-ecstasy-of-intellectualism-7f5781a7b4f9" target="_blank" rel="noopener" style="text-decoration-color:var(--sun);text-underline-offset:6px">Absurdity is the ecstasy of intellectualism ↗</a></h3><p>An essay on why uncomfortable ideas are worth working through.</p><span class="for">Medium</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>The bookstore</h2>
+        <p>eBooks and the free anthology are available from the MayorInspires store on Selar.</p>
+      </div>
+      <div class="books">
+        <a class="book" href="https://selar.com/m/MayorInspires" target="_blank" rel="noopener">
+          <div class="cover c-coral"><span class="a">A Growth Guide for Teens</span><span class="t">Start Where You Are</span></div>
+          <div><span class="tag">Personal growth</span><h3>Start Where You Are</h3></div>
+        </a>
+        <a class="book" href="https://selar.com/m/MayorInspires" target="_blank" rel="noopener">
+          <div class="cover c-ink"><span class="a">MayorInspires</span><span class="t">When The Mirror Lied</span></div>
+          <div><span class="tag">Story</span><h3>When The Mirror Lied</h3></div>
+        </a>
+        <a class="book" href="https://selar.com/m/MayorInspires" target="_blank" rel="noopener">
+          <div class="cover c-sun"><span class="a">Funmilayo Ransome-Kuti</span><span class="t">Lioness of Lisabi</span></div>
+          <div><span class="tag">Biography</span><h3>Lioness of Lisabi</h3></div>
+        </a>
+        <a class="book" href="https://selar.com/m/MayorInspires" target="_blank" rel="noopener">
+          <div class="cover c-teal"><span class="a">MayorInspires</span><span class="t">YAKUBU</span></div>
+          <div><span class="tag">Story</span><h3>YAKUBU</h3></div>
+        </a>
+        <a class="book" href="https://selar.com/m/MayorInspires" target="_blank" rel="noopener">
+          <div class="cover c-plum"><span class="a">Anthology · Vol. I</span><span class="t">Voices of Our Generation</span></div>
+          <div><span class="tag free">Free</span><h3>Voices of Our Generation, Vol. I</h3></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <span class="eyebrow">Speaking, collaborations &amp; interviews</span>
+      <h2>Let's build something.</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <span class="eyebrow">Email</span>
+          <span class="val" id="email">mayorinspires@gmail.com</span>
+          <button type="button" id="copy-email">Copy email</button>
+        </div>
+        <div class=.card wide">
+          <span class="eyebrow">Follow along</span>
+          <div class="socials">
+            <a href="https://www.instagram.com/mayowa.amosun_" target="_blank" rel="noopener">Instagram ↗</a>
+            <a href="https://x.com/MayorInspires" target="_blank" rel="noopener">X ↗</a>
+            <a href="https://www.tiktok.com/@mayowa.amosun" target="_blank" rel="noopener">TikTok ↗</a>
+            <a href="https://www.threads.com/@mayowa.amosun_" target="_blank" rel="noopener">Threads ↗</a>
+            <a href="https://www.facebook.com/share/1GboiW9oYM/" target="_blank" rel="noopener">Facebook ↗</a>
+            <a href="https://medium.com/@mayowaamosun" target="_blank" rel="noopener">Medium ↗</a>
+            <a href="https://selar.com/m/MayorInspires" target="_blank" rel="noopener">Bookstore ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap">
+  <footer><span>© 2026 Mayowa Amosun · MayorInspires · Speak Growth. Live Purpose.</span><a href="#top">Back to top ↑</a></footer>
+</div>
+
+<script>
+document.getElementById('copy-email').addEventListener('click', function () {
+  var btn = this, text = document.getElementById('email').textContent;
+  function done(msg) { btn.textContent = msg; setTimeout(function () { btn.textContent = 'Copy email'; }, 1800); }
+  function fallback() {
+    var r = document.createRange(); r.selectNodeContents(document.getElementById('email'));
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); done('Selected. Press Ctrl+C');
+  }
+  try { navigator.clipboard.writeText(text).then(function () { done('Copied'); }, fallback); } catch (e) { fallback(); }
+});
+</script>
+</body>
+</html>
